@@ -1,0 +1,238 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f2e8;
+    color: #2c2c2c;
+}
+
+/* CABEÇALHO */
+header {
+    background: #142f4c;
+    color: white;
+    padding: 26px 20px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 16px;
+    letter-spacing: 1px;
+}
+
+/* MENU */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+nav a {
+    color: #f4c95d;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 8px 14px;
+    border-radius: 20px;
+    transition: 0.25s;
+}
+
+nav a:hover {
+    background: #f4c95d;
+    color: #142f4c;
+}
+
+/* BANNER */
+.banner {
+    min-height: 460px;
+    background:
+        linear-gradient(
+            rgba(20, 47, 76, 0.82),
+            rgba(20, 47, 76, 0.82)
+        ),
+        url("../img/banner-livraria.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 40px 20px;
+    color: white;
+}
+
+.banner-conteudo {
+    max-width: 760px;
+    background: rgba(0, 0, 0, 0.22);
+    padding: 40px 32px;
+    border-radius: 18px;
+    backdrop-filter: blur(3px);
+}
+
+.banner h2 {
+    font-size: 64px;
+    color: #f4c95d;
+    margin-bottom: 12px;
+}
+
+.slogan {
+    font-size: 26px;
+    font-weight: bold;
+    color: #fff3cf;
+    margin-bottom: 18px;
+}
+
+.banner p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #f1eadc;
+    margin-bottom: 28px;
+}
+
+/* BOTÃO DO BANNER */
+.btn-banner {
+    display: inline-block;
+    background: #f4c95d;
+    color: #142f4c;
+    text-decoration: none;
+    padding: 15px 34px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 16px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
+    transition: 0.25s;
+}
+
+.btn-banner:hover {
+    background: #d9a928;
+    transform: translateY(-3px);
+}
+
+/* SEÇÃO DE PRODUTOS */
+.produtos {
+    padding: 60px 35px;
+    text-align: center;
+}
+
+.produtos h2 {
+    color: #142f4c;
+    font-size: 32px;
+    margin-bottom: 35px;
+    position: relative;
+}
+
+.produtos h2::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: #f4c95d;
+    display: block;
+    margin: 12px auto 0;
+    border-radius: 5px;
+}
+
+/* CARDS */
+.cards {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 28px;
+}
+
+.card {
+    background: white;
+    padding: 18px;
+    border-radius: 18px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
+    transition: 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.20);
+}
+
+.card img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 14px;
+}
+
+.card h3 {
+    color: #142f4c;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #b47b00;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* RODAPÉ */
+footer {
+    background: #142f4c;
+    color: #ddd;
+    text-align: center;
+    padding: 22px 15px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    .banner {
+        min-height: 390px;
+    }
+
+    .banner h2 {
+        font-size: 44px;
+    }
+
+    .slogan {
+        font-size: 21px;
+    }
+
+    .banner p {
+        font-size: 16px;
+    }
+
+    .banner-conteudo {
+        padding: 30px 22px;
+    }
+
+    .produtos {
+        padding: 45px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav a {
+        font-size: 14px;
+        padding: 7px 10px;
+    }
+
+    .banner h2 {
+        font-size: 36px;
+    }
+
+    .card img {
+        height: 270px;
+    }
+}
